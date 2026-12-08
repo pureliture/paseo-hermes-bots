@@ -1,0 +1,45 @@
+{
+  "name": "paseo-hermes-bots",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0-preview.1",
+  "license": "MIT",
+  "description": "허용된 Hermes 프로필의 Bot Chat을 Paseo 네이티브 Agent로 연결합니다.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pureliture/paseo-hermes-bots.git"
+  },
+  "files": [
+    "paseo-plugin.json",
+    "assets/bot-chat-start.png",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "index.client.tsx",
+    "index.server.ts",
+    "client/bot-roster.ts",
+    "client/native-bots.tsx",
+    "server/allowlist.ts",
+    "server/bot-data.ts",
+    "server/chat.ts",
+    "server/gateway.ts",
+    "server/native-bot.ts",
+    "server/provider.ts",
+    "shared/bot.ts"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@getpaseo/client": "0.19.1"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.19.1",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/node": "^22.20.7",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}

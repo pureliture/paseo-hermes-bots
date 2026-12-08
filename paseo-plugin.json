@@ -1,0 +1,17 @@
+{
+  "id": "paseo-hermes-bot-mode",
+  "name": "Hermes Bots",
+  "description": "허용된 Hermes 프로필의 Bot Chat을 Paseo 네이티브 Agent로 연결합니다.",
+  "media": ["assets/bot-chat-start.png"],
+  "requirements": {
+    "paseo": "0.19.1"
+  },
+  "build": [
+    [
+      "npm",
+      "ci",
+      "--omit=dev",
+      "--ignore-scripts"
+    ]
+  ]
+}
